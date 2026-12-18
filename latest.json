@@ -1,8 +1,8 @@
 {
-  "blake3": "8537e87f8a4751c313638ce0b02f741bc70980d5d1fa3a3b356d913c7b9bdb9c",
-  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.5.4/TVYOU.exe",
-  "notes": "Atualização 100% automática: baixa sozinha e entra quando o TVYOU fecha",
-  "sig": "cb567b4c5050b5d8632f97e58b322cac478f84b1296e213c5e65c938825996a1943d906ce885cd5f1ba0523fb01d078a87a93ba14b071065d504ae75e25ae605",
+  "blake3": "241d963064c7ced8434b5eb4acfc8d0559eb95a3a783a23fd64e0e75b6be033a",
+  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.5.5/TVYOU.exe",
+  "notes": "Atualização só quando você clicar; procura só ao abrir",
+  "sig": "e0e6325af8ba7973e5e68396204625feed8a64904fff35558a520fdeeafde09dda30e41e33fc20f991b69ee32053d15397e7a8d91dcf71f48a7fbb60a3761707",
   "size": 27437568,
-  "version": "0.5.4"
+  "version": "0.5.5"
 }
