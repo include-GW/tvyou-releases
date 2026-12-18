@@ -1,8 +1,8 @@
 {
-  "blake3": "8b940aa61e177f12a1c8dbac4b84ab2fd5b93ad5b604deb4a639f149bf01926c",
-  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.3.0/TVYOU.exe",
-  "notes": "Chat novo, responder/editar/apagar pra todos, links e prévias, imagem no app, zip sem baixar, notificações, não lidas, digitando, foto de perfil, busca, DM offline, login salvo, Ctrl+V",
-  "sig": "73fe983dd6cccd3f12b38747fa04bce3b6ae94a861d79bc500b6fe18b4616499550262d2ea69211aa43a9cbc8f152a9162701f13d45e1c1f53cbeafb7ef52e01",
-  "size": 25007104,
-  "version": "0.3.0"
+  "blake3": "4622518eba6229be2009c75d384546ffb162e54b75ddc32057a9ede4f7fda541",
+  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.4.2/TVYOU.exe",
+  "notes": "Transmissão de tela e voz pela cobaia, mini player, expandir na janela",
+  "sig": "a3c8a687f86d283c459948775b1833737ff0c8e0b7322e0b8031478e4e9efb1a0014bbdac9845545731297aa7c1f73389ac907a2dedb68fb5637afe02ab36603",
+  "size": 25551360,
+  "version": "0.4.2"
 }
