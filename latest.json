@@ -1,8 +1,8 @@
 {
-  "blake3": "c7c63ef76519f886efbac7a2df18cf0cda9aa303a4cb0be32aca5192ec7c6928",
-  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.4.3/TVYOU.exe",
-  "notes": "Várias contas no mesmo PC e correção do Lembrar de mim",
-  "sig": "5da2c08fc6c5650743f09a5a55588084117af0ec689c01af4be4ab4131c6796e13ac4cf76350ce8af82bacd9eb45866fb2d72afb864323d53899f5b954f3c703",
-  "size": 25628160,
-  "version": "0.4.3"
+  "blake3": "3d8ccbc539a163296f926c85c67b448db2e6b4d74602cc418cc614e3ef637055",
+  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.4.4/TVYOU.exe",
+  "notes": "Categorias, canais de voz e nomes com emoji e símbolos",
+  "sig": "a863a11eba9cbf5ac04e984e2c1d542b3fbbfb6002c08b1909d0d13bac32acc69ed649adc5906eb0502e09fcc1c2b8852738a865cff26e9deb69109b2dcf0b0f",
+  "size": 25828864,
+  "version": "0.4.4"
 }
