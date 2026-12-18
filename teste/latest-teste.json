@@ -1,8 +1,8 @@
 {
-  "blake3": "fc1942a58721a3cbd26c675e01122ef455aa049019af5ad2f0b1342da9d5b17d",
-  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.4.8/TVYOU.exe",
-  "notes": "Barra de título própria, sem a faixa cinza do Windows",
-  "sig": "c7346b3b87b2332703b4dac3dedf915b3e142f13a1640e2d2ece8989dd3c7d955309b6d259098d163eab0ae56d99b6ba287f7485cc36939b3717f13374c25e0d",
-  "size": 26182144,
-  "version": "0.4.8"
+  "blake3": "5d90c4e31b0a045cd1f14139eafa2bee0108b263e2151787b09906fddb7239ce",
+  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.4.9/TVYOU.exe",
+  "notes": "Chat da call (balãozinho) e aviso de atualização com o TVYOU aberto",
+  "sig": "d33f85259be92b676fa5182ae2abba613a904fd5e0596da6f65e7ec99ae919b4540a003935397c96704122b345998688d58a21bbae0c2e9183a19a52445e3b04",
+  "size": 26185216,
+  "version": "0.4.9"
 }
