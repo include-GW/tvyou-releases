@@ -1,8 +1,8 @@
 {
-  "blake3": "280598240e64a54a3a521a56c1f2ce171eba7a3c786d643c1142402336fc4ea0",
-  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.4.6/TVYOU.exe",
-  "notes": "Configurações da sala: nome, ícone, banner e descrição. Fotos guardadas só no PC do dono",
-  "sig": "ee75c53074fd085a60aab904c8b8a95c485267821adb6ac73f8a363e5033611dfa9e14b6a25203c77c962138c59ecd447c292f17dbd0f11664a0d3d5ac3b1004",
-  "size": 26140160,
-  "version": "0.4.6"
+  "blake3": "0f9ff2a8dbda4fc9f17b8e70588d2c34f1b93c551f736bc5c9395b661e861e38",
+  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.4.7/TVYOU.exe",
+  "notes": "Pedir para ser a cobaia (a cobaia atual aceita ou recusa)",
+  "sig": "5bae1beb78015ebea196fa4ff33d4e5ba832eb6d536f3d152b0eb5c95d8952de8f0471fb38c5095cf567f50d10f7b0f76ce5fea6a6bf239fba8f93dfa1994102",
+  "size": 26203136,
+  "version": "0.4.7"
 }
