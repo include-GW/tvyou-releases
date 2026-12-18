@@ -11,4 +11,4 @@ Depois disso, o TVYOU se atualiza sozinho: quando sair versão nova, aparece **"
 
 Toda versão é assinada. O TVYOU confere a assinatura antes de instalar e recusa qualquer arquivo que não tenha sido publicado pelo dono do projeto.
 
-Versão atual: **0.2.0**
+Versão atual: **0.2.1**

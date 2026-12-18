@@ -1,8 +1,8 @@
 {
-  "blake3": "3f4d8f1761ad1c80ab8e85b08c41b45a56a5073b6e3d585e45d2c1f0eabf96e0",
-  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.2.0/TVYOU.exe",
-  "notes": "Arquivos e fotos no chat, DMs, seguir, dono pode sair, cobaia troca ao fechar, mensagens em ordem",
-  "sig": "3f0c8942fc98da6b4c5f8058b010ae1191a8c35f2c4da11f0706ebdefb8de1a31d454c0154af037e884beadc400e7bfaf62f8b0316934e602cc682366c1aee01",
-  "size": 23149568,
-  "version": "0.2.0"
+  "blake3": "63df72af2f22b6a2d714573d72da9162bd814ca1ebfdca3dec88b4f06f486242",
+  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.2.1/TVYOU.exe",
+  "notes": "Envio de arquivos na hora (janela do Windows e arrastar), sem limite de quantidade e tamanho, apagar do meu PC",
+  "sig": "380bec983626027b0f145ef1149f472c3b7ab9b2128ec6202fae9460493fb61b084cacd633bf6cc534fd83dee29a004cdeb78f1e15bb25a58401e9bc5b482e09",
+  "size": 23666176,
+  "version": "0.2.1"
 }
