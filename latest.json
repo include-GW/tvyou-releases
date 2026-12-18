@@ -1,8 +1,8 @@
 {
-  "blake3": "82df5cf8808b0eda774ecf540ba3f78159e264a371f245949e8cfcff6b435c10",
-  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.4.5/TVYOU.exe",
-  "notes": "Perfil como no Discord: cor do nome, nome de exibição, sobre mim, banner e status",
-  "sig": "e1a36f6df80e354072fee61a141c2726e31ec003f4893a3343f50cb5b00f38fd1b9bd5d6ff0ad1f2b003df25d932cdb3224c7488ac9c30408aeb111f1ed79e00",
-  "size": 26036224,
-  "version": "0.4.5"
+  "blake3": "280598240e64a54a3a521a56c1f2ce171eba7a3c786d643c1142402336fc4ea0",
+  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.4.6/TVYOU.exe",
+  "notes": "Configurações da sala: nome, ícone, banner e descrição. Fotos guardadas só no PC do dono",
+  "sig": "ee75c53074fd085a60aab904c8b8a95c485267821adb6ac73f8a363e5033611dfa9e14b6a25203c77c962138c59ecd447c292f17dbd0f11664a0d3d5ac3b1004",
+  "size": 26140160,
+  "version": "0.4.6"
 }
