@@ -1,8 +1,8 @@
 {
-  "blake3": "7807bda71219f49a1af876b57e58bddfc1e54f7b52d1007153e4e85adc6e3eb6",
-  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.5.2/TVYOU.exe",
-  "notes": "Arquivos organizados em pastas, instalação com atalho no Iniciar e aba Armazenamento",
-  "sig": "3e677bcaf729f524db347c11016145b427d305a13729481d8401eec59a1397104f8d1306d2e454b88a066060a11d663013fa3e0bf6614d8f3b8496c0a15f6f0d",
-  "size": 26446336,
-  "version": "0.5.2"
+  "blake3": "e7b2c472e4b124820d8f24c4b4aaf05570700d09631ae1a32df9e634e16e0008",
+  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.5.3/TVYOU.exe",
+  "notes": "Código de convite curto (8 letras)",
+  "sig": "2ba9a7383edbd88eae26b73a50a2d7604d6d07f88fcf1593c9a4d943f2bec354da2a8785e8f73b3c2812759634d791823d73c4fab009dd6260bed57443395b01",
+  "size": 27386880,
+  "version": "0.5.3"
 }
