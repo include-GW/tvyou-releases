@@ -1,8 +1,8 @@
 {
-  "blake3": "4622518eba6229be2009c75d384546ffb162e54b75ddc32057a9ede4f7fda541",
-  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.4.2/TVYOU.exe",
-  "notes": "Transmissão de tela e voz pela cobaia, mini player, expandir na janela",
-  "sig": "a3c8a687f86d283c459948775b1833737ff0c8e0b7322e0b8031478e4e9efb1a0014bbdac9845545731297aa7c1f73389ac907a2dedb68fb5637afe02ab36603",
-  "size": 25551360,
-  "version": "0.4.2"
+  "blake3": "c7c63ef76519f886efbac7a2df18cf0cda9aa303a4cb0be32aca5192ec7c6928",
+  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.4.3/TVYOU.exe",
+  "notes": "Várias contas no mesmo PC e correção do Lembrar de mim",
+  "sig": "5da2c08fc6c5650743f09a5a55588084117af0ec689c01af4be4ab4131c6796e13ac4cf76350ce8af82bacd9eb45866fb2d72afb864323d53899f5b954f3c703",
+  "size": 25628160,
+  "version": "0.4.3"
 }
