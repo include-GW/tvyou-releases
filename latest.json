@@ -1,8 +1,8 @@
 {
-  "blake3": "e7b2c472e4b124820d8f24c4b4aaf05570700d09631ae1a32df9e634e16e0008",
-  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.5.3/TVYOU.exe",
-  "notes": "Código de convite curto (8 letras)",
-  "sig": "2ba9a7383edbd88eae26b73a50a2d7604d6d07f88fcf1593c9a4d943f2bec354da2a8785e8f73b3c2812759634d791823d73c4fab009dd6260bed57443395b01",
-  "size": 27386880,
-  "version": "0.5.3"
+  "blake3": "8537e87f8a4751c313638ce0b02f741bc70980d5d1fa3a3b356d913c7b9bdb9c",
+  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.5.4/TVYOU.exe",
+  "notes": "Atualização 100% automática: baixa sozinha e entra quando o TVYOU fecha",
+  "sig": "cb567b4c5050b5d8632f97e58b322cac478f84b1296e213c5e65c938825996a1943d906ce885cd5f1ba0523fb01d078a87a93ba14b071065d504ae75e25ae605",
+  "size": 27437568,
+  "version": "0.5.4"
 }
