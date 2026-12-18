@@ -1,8 +1,8 @@
 {
-  "blake3": "9e30822e3cc49743e1d521c1f93251f958f2eca628a962de2abdc10969c037f1",
-  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.5.0/TVYOU.exe",
-  "notes": "Fixar sala no topo, chat abre nas mensagens mais novas, atualização segura se o Windows barrar",
-  "sig": "a99d47a7fc4dfef9644e8a266012cd090912e4c83e83060357169a9d8b8880ade518f331dc5ba2184e3716a2953a5f6c41a04ac3f1959a40a024e6b694612804",
+  "blake3": "b09f32c912007777b4e575729a58c7741cd69f66397a08889bbad3f071358f5f",
+  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.5.1/TVYOU.exe",
+  "notes": "Barra da esquerda no tamanho do Discord",
+  "sig": "e25c254efd11d037aefa519d43c9be74b9c005cf3fe2333eef4c2548f844b6f69fd341dd8b5676da878331675e80c383bcbc0c3e674e0be260ec9e29ac059603",
   "size": 26187264,
-  "version": "0.5.0"
+  "version": "0.5.1"
 }
