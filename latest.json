@@ -1,8 +1,8 @@
 {
-  "blake3": "5d90c4e31b0a045cd1f14139eafa2bee0108b263e2151787b09906fddb7239ce",
-  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.4.9/TVYOU.exe",
-  "notes": "Chat da call (balãozinho) e aviso de atualização com o TVYOU aberto",
-  "sig": "d33f85259be92b676fa5182ae2abba613a904fd5e0596da6f65e7ec99ae919b4540a003935397c96704122b345998688d58a21bbae0c2e9183a19a52445e3b04",
-  "size": 26185216,
-  "version": "0.4.9"
+  "blake3": "9e30822e3cc49743e1d521c1f93251f958f2eca628a962de2abdc10969c037f1",
+  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.5.0/TVYOU.exe",
+  "notes": "Fixar sala no topo, chat abre nas mensagens mais novas, atualização segura se o Windows barrar",
+  "sig": "a99d47a7fc4dfef9644e8a266012cd090912e4c83e83060357169a9d8b8880ade518f331dc5ba2184e3716a2953a5f6c41a04ac3f1959a40a024e6b694612804",
+  "size": 26187264,
+  "version": "0.5.0"
 }
