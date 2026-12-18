@@ -1,8 +1,8 @@
 {
-  "blake3": "b09f32c912007777b4e575729a58c7741cd69f66397a08889bbad3f071358f5f",
-  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.5.1/TVYOU.exe",
-  "notes": "Barra da esquerda no tamanho do Discord",
-  "sig": "e25c254efd11d037aefa519d43c9be74b9c005cf3fe2333eef4c2548f844b6f69fd341dd8b5676da878331675e80c383bcbc0c3e674e0be260ec9e29ac059603",
-  "size": 26187264,
-  "version": "0.5.1"
+  "blake3": "7807bda71219f49a1af876b57e58bddfc1e54f7b52d1007153e4e85adc6e3eb6",
+  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.5.2/TVYOU.exe",
+  "notes": "Arquivos organizados em pastas, instalação com atalho no Iniciar e aba Armazenamento",
+  "sig": "3e677bcaf729f524db347c11016145b427d305a13729481d8401eec59a1397104f8d1306d2e454b88a066060a11d663013fa3e0bf6614d8f3b8496c0a15f6f0d",
+  "size": 26446336,
+  "version": "0.5.2"
 }
