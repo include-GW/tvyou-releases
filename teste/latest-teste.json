@@ -1,8 +1,8 @@
 {
-  "blake3": "3d8ccbc539a163296f926c85c67b448db2e6b4d74602cc418cc614e3ef637055",
-  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.4.4/TVYOU.exe",
-  "notes": "Categorias, canais de voz e nomes com emoji e símbolos",
-  "sig": "a863a11eba9cbf5ac04e984e2c1d542b3fbbfb6002c08b1909d0d13bac32acc69ed649adc5906eb0502e09fcc1c2b8852738a865cff26e9deb69109b2dcf0b0f",
-  "size": 25828864,
-  "version": "0.4.4"
+  "blake3": "82df5cf8808b0eda774ecf540ba3f78159e264a371f245949e8cfcff6b435c10",
+  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.4.5/TVYOU.exe",
+  "notes": "Perfil como no Discord: cor do nome, nome de exibição, sobre mim, banner e status",
+  "sig": "e1a36f6df80e354072fee61a141c2726e31ec003f4893a3343f50cb5b00f38fd1b9bd5d6ff0ad1f2b003df25d932cdb3224c7488ac9c30408aeb111f1ed79e00",
+  "size": 26036224,
+  "version": "0.4.5"
 }
