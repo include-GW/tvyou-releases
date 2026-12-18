@@ -1,8 +1,8 @@
 {
-  "blake3": "e552b5238ca97b2ed4fa7e8197c94651c2f39123d21129b55d2ea87d5bbbca05",
-  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/teste/0.4.0/TVYOU.exe",
-  "notes": "Versão de teste: transmissão de tela e voz",
-  "sig": "8b1cda60f7c014b08c052456fb22c5011788360f4322ebce50b1aa1159d5789b5d3ff1db96a0517a10be47723915dc06d9203aa2b00ba5be65384e81eb208308",
-  "size": 25453056,
-  "version": "0.4.0"
+  "blake3": "03ab14e4a0a64c33d025fe1fc478e57b213e5a446d3c4f569ff9b0b661cbbf86",
+  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/teste/0.4.1/TVYOU.exe",
+  "notes": "Teste: sem efeito espelho, expandir na janela, mini player",
+  "sig": "a050efe11387b9d0228ec6edb0d75969d436007e0a5f034f173142d588abf4141d606c792992864634d707da3acde4330924268d3b7613533f06c8ed8514df05",
+  "size": 25489408,
+  "version": "0.4.1"
 }
