@@ -1,8 +1,8 @@
 {
-  "blake3": "f444504e6db2a7df16a6151554c03862d9a080a5680b93a0ed4335d2a52356ef",
-  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.5.8/TVYOU.exe",
-  "notes": "Sem a barrinha de compartilhamento, voz e áudio, tela cheia estável (versão menor)",
-  "sig": "78f682afc081cb798bdb694985aac485b70b5e450eab3cfc37a4258f3460ed4b32f566587dceffb1f70ed9a312fb90923d179e51d7de936d28f89663daf15b0d",
-  "size": 27499008,
-  "version": "0.5.8"
+  "blake3": "5a0d66bd059b7195e0f087a23f29c11ffb0c8c5bcea71450f45654b737252544",
+  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.5.9/TVYOU.exe",
+  "notes": "Tela cheia limpa: controles só com o mouse embaixo; sem a barrinha de compartilhamento",
+  "sig": "0b8823d0ffa187c00a7dc556953f70f19fb0ad9e4565070227748d0256524ec6787beb4f8bacb0172a40348d3b0690955f467819dbb70ee4ce72428312d8e30c",
+  "size": 27498496,
+  "version": "0.5.9"
 }
