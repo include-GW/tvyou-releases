@@ -1,8 +1,8 @@
 {
-  "blake3": "241d963064c7ced8434b5eb4acfc8d0559eb95a3a783a23fd64e0e75b6be033a",
-  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.5.5/TVYOU.exe",
-  "notes": "Atualização só quando você clicar; procura só ao abrir",
-  "sig": "e0e6325af8ba7973e5e68396204625feed8a64904fff35558a520fdeeafde09dda30e41e33fc20f991b69ee32053d15397e7a8d91dcf71f48a7fbb60a3761707",
-  "size": 27437568,
-  "version": "0.5.5"
+  "blake3": "40b33dfb9210f368c584df998efd3fb2ecaa4678c9c3b1d41bcf2daf5fef7fd6",
+  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.5.6/TVYOU.exe",
+  "notes": "Voz e áudio (microfone, fone, supressor de ruído), transmissão para ao sair da call, sem eco da própria voz, tela cheia estável, tamanho total no Armazenamento",
+  "sig": "ab3f66d6ca76200f68e032d21812dfc9eaaa665e5bcb24072e13ffadbed2ec3bc19285014b1ef7bd622c7d38ad80dc07282daf270deb0ecd71f5b7f3eb24b10e",
+  "size": 43482200,
+  "version": "0.5.6"
 }
