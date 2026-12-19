@@ -1,8 +1,8 @@
 {
-  "blake3": "40b33dfb9210f368c584df998efd3fb2ecaa4678c9c3b1d41bcf2daf5fef7fd6",
-  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.5.6/TVYOU.exe",
-  "notes": "Voz e áudio (microfone, fone, supressor de ruído), transmissão para ao sair da call, sem eco da própria voz, tela cheia estável, tamanho total no Armazenamento",
-  "sig": "ab3f66d6ca76200f68e032d21812dfc9eaaa665e5bcb24072e13ffadbed2ec3bc19285014b1ef7bd622c7d38ad80dc07282daf270deb0ecd71f5b7f3eb24b10e",
-  "size": 43482200,
-  "version": "0.5.6"
+  "blake3": "d108bbe802b7b8962f996f73346fc4ad0c3e678871e4f48f3e3d1fe57234adbf",
+  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.5.7/TVYOU.exe",
+  "notes": "Sem a barrinha de 'compartilhando sua tela' ao transmitir",
+  "sig": "b615050b36838d5bc44fc7f4877cc7aa96139b0228c60975f284899278171fa01591d9254fec7bb369677443d249e524c9d4d629ba87808d968a3359fc361907",
+  "size": 43529323,
+  "version": "0.5.7"
 }
