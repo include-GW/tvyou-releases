@@ -1,8 +1,8 @@
 {
-  "blake3": "285f960d6bfddaf9d1cec551fac29195b5a1ea195d1c33762858f1831bdee10a",
-  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.6.1/TVYOU.exe",
-  "notes": "Um TVYOU só por vez (sem aviso falso de 'fechou de repente'); diagnóstico da barra de compartilhamento",
-  "sig": "3a8dd932076e9b36ac4b805c428ec582bf6711b58406d6efa54e711a9b42ef8d7366e87cbf171af69e64129f64f653285f31725754c3ef499502997354d2620a",
-  "size": 27535360,
-  "version": "0.6.1"
+  "blake3": "4f8e319c1e8f67bf78e270a19333dcdc037160d84446dc88aba76f185e329deb",
+  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.6.2/TVYOU.exe",
+  "notes": "Supressor de ruído por IA (RNNoise), igual ao Discord: corta teclado, mouse e ventilador; portão de ruído de verdade",
+  "sig": "b31a8205ba2d45761f121480c70d95996519c15381fb20e36e656c2b18cf55e3bc23850746354259fc44517ac0d36d646d98012c08a088c56a418d5dbd054405",
+  "size": 27776000,
+  "version": "0.6.2"
 }
