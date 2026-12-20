@@ -1,8 +1,8 @@
 {
-  "blake3": "4f8e319c1e8f67bf78e270a19333dcdc037160d84446dc88aba76f185e329deb",
-  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.6.2/TVYOU.exe",
-  "notes": "Supressor de ruído por IA (RNNoise), igual ao Discord: corta teclado, mouse e ventilador; portão de ruído de verdade",
-  "sig": "b31a8205ba2d45761f121480c70d95996519c15381fb20e36e656c2b18cf55e3bc23850746354259fc44517ac0d36d646d98012c08a088c56a418d5dbd054405",
-  "size": 27776000,
-  "version": "0.6.2"
+  "blake3": "76419525e2dffdb612315c4e57fb9b6554536d3dba79a663d1afb2cec1fd4f2c",
+  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.6.3/TVYOU.exe",
+  "notes": "Áudio completo: filtro de graves, compressor que nivela a voz, teto anti-estouro (nunca distorce) e escolha de qualidade da voz",
+  "sig": "b169042f9e520efbc233fe7698d2cbf01397f05cb0e1d70bf992653d0eef31aa553cbfd4468e3db45d6fad35be78936668b70d61f5a1435aa3b87548c384360a",
+  "size": 27775488,
+  "version": "0.6.3"
 }
