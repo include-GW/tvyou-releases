@@ -1,8 +1,8 @@
 {
-  "blake3": "52ec4ff51fc541cad49023687155bc788a02cc9c195d12328d103e7825a727fd",
-  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.6.4/TVYOU.exe",
-  "notes": "Perfis de entrada (Isolamento de voz / Estúdio / Personalizado), Apertar para falar e sons de evento — no estilo Discord",
-  "sig": "5be0b06d3c44cc8722bb5a81452a95e3bd323140fd2ae74d108e82054e998a95f3ff274a278e4a19e86123341beb73fc4d41363941522f5e5212fb1876a0610b",
-  "size": 27776000,
-  "version": "0.6.4"
+  "blake3": "4e3e40e109078a1b2f94ae855701e06cb52839bb2b8a35bbc30c20b4f453e2cd",
+  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.7.0/TVYOU.exe",
+  "notes": "Áudio completo (GTCRN, volumes 1-200, EQ, de-esser), verde colado na voz, sons para todos, mutado/surdo visível, som do cobaia e a nova logo",
+  "sig": "a647f1496a5a44efb7052261c129aac511dbf1a044b8f29947bd5b33f8634baa190b713de4db9b3f63165bb46b00df541f0cb13ebc46d55bc70c38f48690da0b",
+  "size": 28004352,
+  "version": "0.7.0"
 }
