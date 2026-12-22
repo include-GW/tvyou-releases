@@ -1,8 +1,8 @@
 {
-  "blake3": "36c7e3b25f1f7541e3cb5c67a0d5af5f8e2d9bdb858af0d34494da1711f97b1d",
-  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.9.5/TVYOU.exe",
-  "notes": "Convite para a call agora toca notificacao nativa do Windows (aparece com o app minimizado). Inclui tudo da 0.9.4: menu de membro completo, sair da transmissao, transmissao abre so no clique, qualidade adaptativa.",
-  "sig": "92017660af02d84f76aa2212ab4bce485cfe6ee48cce264c86e6d721a095f67f20519765ada527815842203139832ed9147f6e6128422b80dea4c801a01c7a0a",
-  "size": 28110336,
-  "version": "0.9.5"
+  "blake3": "ad2c3b17c389730af56d5ad54836ed449545086b27033bb10be026cea36af338",
+  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.9.6/TVYOU.exe",
+  "notes": "Correcao: notificacao nativa do Windows agora e registrada para aparecer mesmo com o app portatil (convites, cobaia e mensagens).",
+  "sig": "90534ec3053fbfaca95599ad9fdb3488ac8cc6182e2045d1c5ff5cf5094598d649a872ffefe35da69bcdf9f2f8d44c2e96f4c9a572708d32d0f3b08ccff8970e",
+  "size": 28118016,
+  "version": "0.9.6"
 }
