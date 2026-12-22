@@ -1,8 +1,8 @@
 {
-  "blake3": "0529deb5c671c1f6fe32546a4aeb912804cfdf6a2560979441cd1af2952f36d8",
-  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.9.4/TVYOU.exe",
-  "notes": "Menu ao clicar no membro (convidar, mover de call, tirar da call, silenciar/ensurdecer no servidor, volume por pessoa, silenciar local), sair da transmissao continuando na call, transmissao abre so no clique, qualidade adaptativa e menu que rola quando nao cabe.",
-  "sig": "b49e172c97764b8d3f46db0c265e1dc258fb94670a5ce2ef21edf6a7039fb1b5aec9158948e7f198ca9963e2c13ac6bd8f08c0202cceb31be648855b6972f40b",
-  "size": 28119552,
-  "version": "0.9.4"
+  "blake3": "36c7e3b25f1f7541e3cb5c67a0d5af5f8e2d9bdb858af0d34494da1711f97b1d",
+  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.9.5/TVYOU.exe",
+  "notes": "Convite para a call agora toca notificacao nativa do Windows (aparece com o app minimizado). Inclui tudo da 0.9.4: menu de membro completo, sair da transmissao, transmissao abre so no clique, qualidade adaptativa.",
+  "sig": "92017660af02d84f76aa2212ab4bce485cfe6ee48cce264c86e6d721a095f67f20519765ada527815842203139832ed9147f6e6128422b80dea4c801a01c7a0a",
+  "size": 28110336,
+  "version": "0.9.5"
 }
