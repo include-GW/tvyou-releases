@@ -1,8 +1,8 @@
 {
-  "blake3": "4e3e40e109078a1b2f94ae855701e06cb52839bb2b8a35bbc30c20b4f453e2cd",
-  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.7.0/TVYOU.exe",
-  "notes": "Áudio completo (GTCRN, volumes 1-200, EQ, de-esser), verde colado na voz, sons para todos, mutado/surdo visível, som do cobaia e a nova logo",
-  "sig": "a647f1496a5a44efb7052261c129aac511dbf1a044b8f29947bd5b33f8634baa190b713de4db9b3f63165bb46b00df541f0cb13ebc46d55bc70c38f48690da0b",
-  "size": 28004352,
-  "version": "0.7.0"
+  "blake3": "0529deb5c671c1f6fe32546a4aeb912804cfdf6a2560979441cd1af2952f36d8",
+  "exe_url": "https://raw.githubusercontent.com/include-GW/tvyou-releases/main/versoes/0.9.4/TVYOU.exe",
+  "notes": "Menu ao clicar no membro (convidar, mover de call, tirar da call, silenciar/ensurdecer no servidor, volume por pessoa, silenciar local), sair da transmissao continuando na call, transmissao abre so no clique, qualidade adaptativa e menu que rola quando nao cabe.",
+  "sig": "b49e172c97764b8d3f46db0c265e1dc258fb94670a5ce2ef21edf6a7039fb1b5aec9158948e7f198ca9963e2c13ac6bd8f08c0202cceb31be648855b6972f40b",
+  "size": 28119552,
+  "version": "0.9.4"
 }
